@@ -54,7 +54,7 @@ Signature pieces:
 ## Content accuracy (non-negotiable)
 
 - Only facts from the resume. No invented projects, clients, metrics, tool names (no bug-tracker brand: the resume says "bug tracking tools"), certifications or testimonials.
-- Selenium with Java was learned in training; don't present it as Java development experience. Playwright (JavaScript) comes from Dijisha's own summary (given by the user); it is not tied to a specific role.
+- Selenium with Java was learned in training; don't present it as Java development experience. Playwright (JavaScript/TypeScript) is on the resume's skills list; it is not tied to a specific role.
 - Dijisha's pronouns are unconfirmed: site copy is first person; the assistant uses her name.
 
 ## Conventions
