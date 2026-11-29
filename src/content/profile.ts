@@ -13,7 +13,7 @@ export const profile = {
   firstName: "Dijisha",
   role: "Software Tester / QA Engineer",
   /** Wording from the resume summary; update the resume and this together. */
-  experience: "3+ years",
+  experience: "3.4 years",
   city: "Bangalore",
   region: "Karnataka",
   country: "India",
@@ -33,7 +33,7 @@ export const profile = {
   },
   currentRole: { title: "Software Tester", company: "Kiebot", since: "2023" },
   summary:
-    "Software QA engineer with 3+ years of experience. I test web and mobile applications through end-to-end manual testing, automation testing using Selenium WebDriver and Playwright, and API testing with Postman. I also have experience working in Agile Scrum environments, ensuring software quality through effective test planning, execution and defect tracking.",
+    "Software QA engineer with 3.4 years of experience. I test web and mobile applications through end-to-end manual testing, automation testing using Selenium WebDriver and Playwright, and API testing with Postman. I also have experience working in Agile Scrum environments, ensuring software quality through effective test planning, execution and defect tracking.",
   /** Search description: name, role, place and the main skills, under 160 characters. */
   seoDescription:
     "Dijisha Dileep, QA engineer in Bangalore: manual and automation testing with Selenium WebDriver and Playwright, API testing with Postman, Agile Scrum.",

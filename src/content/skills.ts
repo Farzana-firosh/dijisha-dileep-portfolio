@@ -28,7 +28,7 @@ export const skillGroups: SkillGroup[] = [
     label: "Automation",
     items: [
       { name: "Selenium WebDriver", note: "learned with Java at TCS and ICT Academy" },
-      { name: "Playwright", note: "JavaScript" },
+      { name: "Playwright", note: "JavaScript / TypeScript" },
     ],
   },
   {
